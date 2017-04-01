@@ -1,4 +1,4 @@
-__metacomment__: feel free to add definitions / finesse definitions as discussions regarding terminology come up in team discussions / main discussions.
+_metacomment: feel free to add definitions / finesse definitions as discussions regarding terminology come up in team discussions / main discussions._
 
 **Fault**: hardware or software defect. (disguish between hardware fault and software fault)
 
@@ -6,7 +6,7 @@ __metacomment__: feel free to add definitions / finesse definitions as discussio
 
 **Masking**: a value of a signal is the same as the value induced by the fault, it is considered masked. Masking can occur in digital logic [e.g. gate logic]. (software masking)
 
-**Quality: TODO
+**Quality**: TODO
 - adrian: an umbrella term for the combined precision and accuracy of a computation?
 
 **Error**: a fault whose value is different from the signal value.
