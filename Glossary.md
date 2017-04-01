@@ -7,12 +7,13 @@
 **Error**: a fault whose value is different from the signal value.
 
 **Precision**: repeatability or fineness of control - the variance (dartboard example: darts clustered around a point not necessarily on the bull's-eye).
-Adrian: should precision always imply some sort of nondeterminism? 
-Phillip: different than reliability.
-nondeterministic (can't say anything about the distribution even) != probabilistic
-numerical imprecision
-Adrian: should the definition involve something statistical? 
-Phillip: Precision = variance.
+
+- Adrian: should precision always imply some sort of nondeterminism? 
+- Phillip: different than reliability.
+- nondeterministic (can't say anything about the distribution even) != probabilistic
+- numerical imprecision
+- Adrian: should the definition involve something statistical? 
+- Phillip: Precision = variance?
 
 **Accuracy**: difference from the correct value - how close the expected value is from the correct value (dartboard example: darts' proximity to center of dart board).
 
@@ -21,3 +22,4 @@ Phillip: Precision = variance.
 **Approximate Computing**: TODO
 
 **Fault-Tolerance**: operate system to ensure accurate result is attained with no variance in the presence of faults. 
+- Q. why don't we refer to this as error tolerance? We don't care about masked faults.
